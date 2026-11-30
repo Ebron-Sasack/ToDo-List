@@ -4,6 +4,8 @@ jobs:
   build-and-test-jobs:
     runs-on: ubuntu-lastest
     steps:
+      - name: checkout code
+        uses: actions/checkout@v7
       - name: build it
         run: mvn clean install -DskipTests
       - name: test it
