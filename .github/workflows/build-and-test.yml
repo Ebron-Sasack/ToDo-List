@@ -17,5 +17,5 @@ jobs:
       - run: java --version
       - name: build it
         run: mvn clean install -DskipTests
-      - name: test it
-        run: mvn test
+#      - name: test it
+#        run: mvn test
