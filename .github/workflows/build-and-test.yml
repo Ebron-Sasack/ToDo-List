@@ -1,5 +1,8 @@
 name: Backend application build and test
-on: workflow_dispatch
+on:
+  push:
+    branches:
+      - main
 jobs:
   build-and-test-jobs:
     runs-on: ubuntu-lastest
