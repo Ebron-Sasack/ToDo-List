@@ -1,0 +1,10 @@
+name: Backend application build and test
+on: workflow_dispatch
+jobs:
+  build-and-test-jobs:
+    runs-on: ubuntu-lastest
+    steps:
+      - name: build it
+        run: mvn clean install -DskipTests
+      - name: test it
+        run: mvn test
