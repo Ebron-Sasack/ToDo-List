@@ -5,7 +5,7 @@ on:
       - main
 jobs:
   build-and-test-jobs:
-    runs-on: ubuntu-lastest
+    runs-on: ubuntu-latest
     steps:
       - name: checkout code
         uses: actions/checkout@v7
